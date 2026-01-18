@@ -1,0 +1,45 @@
+.feature-h3 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    color: #2b2b2b;
+}
+
+/* Right Section Image Overlap */
+.feature-img-wrapper {
+    min-height: 500px;
+    padding-top: 2rem;
+}
+
+/* Brown border frame behind images */
+.feature-frame {
+    bottom: 0;
+    right: 0;
+    width: 70%;
+    height: 80%;
+    border: 5px solid #b78d65; /* तुमच्या थीमला मॅच होणारा ब्राऊन कलर */
+    z-index: 1;
+}
+
+.f-img-one {
+    top: 0;
+    right: 15%;
+    width: 70%;
+    z-index: 2;
+}
+
+.f-img-two {
+    bottom: 10%;
+    left: 0;
+    width: 65%;
+    z-index: 3;
+}
+
+.f-img-one img, .f-img-two img {
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/* Text Styling matching other sections */
+.section-title {
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 2px;
+}

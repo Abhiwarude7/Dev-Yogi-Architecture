@@ -1,0 +1,53 @@
+/* Sidebar Tabs Styling */
+.project-tab-item {
+    background-color: #f8f9fa; /* Light grey by default */
+    cursor: pointer;
+    transition: all 0.4s ease;
+    border-left: 5px solid transparent;
+}
+
+.project-tab-item h4 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    color: #2b2b2b;
+}
+
+/* Active State - Matches Brown Color in Image */
+.project-tab-item.active {
+    background-color: #b78d65 !important;
+    border-left: 5px solid #2b2b2b;
+}
+
+.project-tab-item.active h4 {
+    color: #ffffff !important;
+}
+
+.project-tab-item:hover:not(.active) {
+    background-color: #eeeeee;
+}
+
+/* Main Content Styles */
+.project-main-img {
+    height: 400px;
+    object-fit: cover;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.btn-project-primary {
+    background-color: #b78d65 !important;
+    color: white !important;
+    border-radius: 0;
+    font-family: 'Oswald', sans-serif;
+    text-transform: capitalize;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-project-primary:hover {
+    background-color: #967352 !important;
+}
+
+/* Check Icon Color */
+.fa-check.text-primary {
+    color: #b78d65 !important;
+}

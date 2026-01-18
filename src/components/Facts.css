@@ -1,0 +1,96 @@
+/* कार्डचे मुख्य स्ट्रक्चर */
+.fact-item {
+    transition: all 0.5s ease;
+    z-index: 1;
+    border: 1px solid #f0f0f0;
+    margin-top: 30px;
+}
+
+/* वरची कलर बार */
+.card-top-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    transition: 0.5s;
+}
+
+/* आयकॉन बॉक्स स्टाईल */
+.fact-icon-container {
+    margin-top: -30px; /* आयकॉन अर्धा वर काढण्यासाठी */
+    display: flex;
+    justify-content: center;
+    position: relative;
+    z-index: 3;
+}
+
+.icon-box {
+    width: 80px;
+    height: 80px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: 0.5s;
+}
+
+.icon-box img {
+    width: 45px;
+    transition: 0.5s;
+}
+
+/* माऊस नेल्यावर होणारे बदल (Hover Effects) */
+.fact-item:hover {
+    transform: translateY(-15px); /* कार्ड वर सरकवणे */
+    border-color: transparent;
+}
+
+.fact-item:hover .icon-box {
+    transform: rotateY(360deg); /* आयकॉन गोल फिरवणे */
+    background-color: #ffffff;
+}
+
+.fact-item:hover .fact-title, 
+.fact-item:hover p {
+    color: #ffffff !important; /* टेक्स्ट पांढरा करणे */
+    position: relative;
+    z-index: 3;
+}
+
+/* कलरफुल लेयर जो खालून वर येतो */
+.hover-overlay {
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+    z-index: 2;
+    border-radius: 5px;
+}
+
+.fact-item:hover .hover-overlay {
+    bottom: 0; /* लेयर वर आणणे */
+}
+
+
+.fact-title, .mb-0 {
+    position: relative;
+    z-index: 3;
+    transition: 0.5s;
+}
+.fact-number {
+    transition: 0.5s;
+    position: relative;
+    z-index: 3;
+    font-family: 'Montserrat', sans-serif; /* किंवा तुमची फॉन्ट फॅमिली */
+}
+
+/* माऊस नेल्यावर नंबरचा रंग पांढरा व्हावा म्हणून */
+.fact-item:hover .fact-number {
+    color: #ffffff !important;
+}
+
+/* बाकीचे CSS (card-top-bar, hover-overlay इ.) आधीच्या प्रतिसादाप्रमाणेच ठेवा */

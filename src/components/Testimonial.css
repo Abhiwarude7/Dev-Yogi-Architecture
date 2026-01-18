@@ -1,0 +1,66 @@
+/* Swiper Customization */
+.testimonial-swiper {
+    padding-bottom: 50px;
+}
+
+/* Image Layout - Matches Screenshot 2026-01-18 122045.png */
+.main-img-container {
+    position: relative;
+    width: 100px;
+    height: 100px;
+}
+
+.main-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 5px solid #ffffff;
+}
+
+.side-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    opacity: 0.5; /* Faded side images like screenshot */
+}
+
+/* Quote Icon Overlay */
+.quote-icon {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ffffff;
+    color: #b78d65; /* Brown color icon */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    font-size: 12px;
+}
+
+/* Typography */
+.testimonial-text {
+    max-width: 800px;
+    margin: 0 auto;
+    color: #666666;
+    line-height: 1.8;
+}
+
+.client-name {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+}
+
+.client-role {
+    color: #b78d65;
+    text-transform: capitalize;
+}
+
+/* Swiper Pagination Color */
+.swiper-pagination-bullet-active {
+    background: #b78d65 !important;
+}

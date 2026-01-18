@@ -1,0 +1,69 @@
+/* Color Palette from Screenshots */
+:root {
+    --primary-brown: #b78d65;
+    --dark-text: #2b2b2b;
+}
+
+/* Titles */
+.hero-title {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    color: var(--dark-text);
+}
+
+.section-title {
+    color: var(--primary-brown);
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 2px;
+}
+
+/* Icon Box Styling */
+.contact-icon-box {
+    width: 70px;
+    height: 70px;
+    background-color: #f8f9fa !important;
+}
+
+.icon-brown {
+    color: var(--primary-brown);
+    font-size: 1.5rem;
+}
+
+.contact-number {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    color: var(--dark-text);
+}
+
+/* Form Inputs */
+.custom-input {
+    height: 55px;
+    border-radius: 0;
+    border: 1px solid #ced4da;
+    background-color: #ffffff;
+}
+
+.custom-input:focus {
+    border-color: var(--primary-brown);
+    box-shadow: none;
+}
+
+textarea.custom-input {
+    height: auto !important;
+}
+
+/* Main Action Button - Matches Brown Theme */
+.btn-brown-action {
+    background-color: var(--primary-brown) !important;
+    border-color: var(--primary-brown) !important;
+    color: white !important;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    text-transform: capitalize;
+    border-radius: 0;
+    transition: 0.3s;
+}
+
+.btn-brown-action:hover {
+    background-color: #967352 !important;
+}

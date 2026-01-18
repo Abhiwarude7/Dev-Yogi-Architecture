@@ -1,0 +1,74 @@
+/* Section & Title Styling */
+.section-title {
+    color: #b78d65; /* Brown color from screenshot */
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 2px;
+}
+
+.hero-title {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+}
+
+/* Team Item Wrapper */
+.team-item {
+    transition: .5s;
+    border: 5px solid transparent; /* Default transparent border */
+}
+
+/* Hover State: Image Border */
+.team-item:hover {
+    border-color: #b78d65; /* Brown border on hover */
+}
+
+/* Social Overlay Styling */
+.team-img-wrapper {
+    position: relative;
+}
+
+.team-social-overlay {
+    position: absolute;
+    width: 100%;
+    bottom: -60px; /* Hide initially */
+    left: 0;
+    transition: .5s;
+    z-index: 2;
+}
+
+/* Hover State: Slide Social Icons Up */
+.team-item:hover .team-social-overlay {
+    bottom: 0; /* Slide into view */
+}
+
+.team-social-overlay .d-flex {
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Social Icons Button Styling */
+.btn-square {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8f9fa;
+    color: #b78d65;
+    transition: .3s;
+}
+
+.btn-square:hover {
+    background: #b78d65;
+    color: #ffffff;
+}
+
+/* Name & Role Font */
+.member-name {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+}
+
+.member-role {
+    color: #b78d65;
+    text-transform: uppercase;
+    font-weight: 500;
+}

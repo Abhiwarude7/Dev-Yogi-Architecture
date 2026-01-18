@@ -1,0 +1,87 @@
+/* Caption चा बॅकग्राउंड थोडा गडद करण्यासाठी */
+.carousel-caption {
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    background: rgba(0, 0, 0, .4); /* मोबाईलवर मजकूर वाचण्यासाठी थोडा जास्त गडद केला आहे */
+    z-index: 1;
+}
+
+/* Vertical Indicators ला उजव्या बाजूला सेट करणे */
+.vertical-indicators {
+    left: auto !important;
+    right: 20px !important;
+    bottom: auto !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    flex-direction: column !important;
+    margin: 0 !important;
+}
+
+.vertical-indicators button {
+    width: 60px !important;
+    height: 60px !important;
+    text-indent: 0 !important;
+    background: none !important;
+    border: 2px solid rgba(255, 255, 255, .5) !important;
+    opacity: 0.5;
+    margin: 5px 0 !important;
+    padding: 0 !important;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.vertical-indicators button.active {
+    opacity: 1;
+    border-color: #b78d65 !important;
+}
+
+.vertical-indicators button img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* --- MOBILE RESPONSIVE SETTINGS --- */
+
+@media (max-width: 768px) {
+    /* १. मोबाईलवर हेडलाईन खूप मोठी नको म्हणून */
+    .hero-title {
+        font-size: 2.5rem !important;
+        line-height: 1.2;
+    }
+
+    /* २. मोबाईलवर थंबनेल इमेजेस लपवणे (स्क्रीन मोकळी दिसेल) किंवा लहान करणे */
+    .vertical-indicators {
+        right: 10px !important;
+    }
+    
+    .vertical-indicators button {
+        width: 45px !important;
+        height: 45px !important;
+    }
+
+    /* ३. मोबाईलवर पॅराग्राफ थोडा लहान करणे */
+    .carousel-caption p {
+        font-size: 1rem !important;
+        margin-bottom: 20px !important;
+    }
+
+    /* ४. कॅरोसेल इमेजची उंची सेट करणे जेणेकरून मजकूर बाहेर जाणार नाही */
+    .carousel-item img {
+        height: 80vh; /* मोबाईलवर ८०% स्क्रीन उंची */
+        object-fit: cover;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2rem !important;
+    }
+    
+    /* ५. मोबाईलवर थंबनेल लपवायचे असतील तर खालील अनकमेंट करा */
+    /* .vertical-indicators { display: none !important; } */
+}

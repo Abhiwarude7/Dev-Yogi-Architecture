@@ -1,0 +1,132 @@
+/* --- Footer Main Styling --- */
+.footer {
+    background-color: #111111 !important; /* अधिक गडद काळा रंग */
+    color: #a0a0a0 !important;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-heading {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    position: relative;
+    padding-bottom: 10px;
+    color: #ffffff !important;
+}
+
+/* हेडलाईनच्या खाली सोन्यारी रेषा (Dynamic Underline) */
+.footer-heading::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 2px;
+    background: #b78d65;
+    transition: 0.5s;
+}
+
+.footer:hover .footer-heading::after {
+    width: 80px; /* माऊस नेल्यावर रेषा मोठी होईल */
+}
+
+/* --- Dynamic Link Hover Effects --- */
+.footer-link {
+    color: #a0a0a0 !important;
+    transition: all 0.4s ease;
+    display: flex;
+    align-items: center;
+    text-decoration: none !important;
+}
+
+.footer-link i {
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.footer-link:hover {
+    color: #b78d65 !important;
+    padding-left: 10px; /* लिंक उजवीकडे सरकेल */
+}
+
+.footer-link:hover i {
+    transform: translateX(5px);
+}
+
+/* --- Social Buttons with Pulse Animation --- */
+.footer-social-btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(183, 141, 101, 0.3) !important;
+    color: #b78d65 !important;
+    transition: 0.5s;
+    border-radius: 0 !important;
+}
+
+.footer-social-btn:hover {
+    background: #b78d65 !important;
+    color: #ffffff !important;
+    transform: translateY(-5px) rotate(360deg); /* बटन गोल फिरेल */
+}
+
+/* --- Newsletter Field with Shimmer --- */
+.newsletter-form .form-control {
+    border-radius: 0;
+    border: 1px solid #333 !important;
+    transition: 0.5s;
+}
+
+.newsletter-form .form-control:focus {
+    border-color: #b78d65 !important;
+    box-shadow: none;
+    background: rgba(255, 255, 255, 0.05) !important;
+}
+
+.btn-brown-footer {
+    background-color: #b78d65;
+    color: white;
+    border-radius: 0;
+    font-family: 'Oswald', sans-serif;
+    transition: 0.5s;
+    border: none;
+    font-weight: 600;
+}
+
+.btn-brown-footer:hover {
+    background-color: #8e6d4e;
+    letter-spacing: 1px;
+}
+
+/* --- Copyright & Bottom Section --- */
+.copyright-section {
+    background: #000000;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-site-link {
+    color: #b78d65 !important;
+    font-weight: bold;
+    text-decoration: none !important;
+}
+
+.footer-site-link:hover {
+    color: #ffffff !important;
+    text-decoration: underline !important;
+}
+
+/* --- Mobile View Animation --- */
+@media (max-width: 768px) {
+    .footer {
+        text-align: center;
+    }
+    .footer-link {
+        justify-content: center;
+    }
+    .footer-heading::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}

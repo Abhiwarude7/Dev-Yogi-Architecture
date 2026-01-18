@@ -1,0 +1,46 @@
+/* Color Palette */
+:root {
+    --primary-brown: #b78d65;
+    --dark-bg: #1a1a1a; /* Professional dark gray/black */
+}
+
+/* Background & Spacing */
+.top-bar-container {
+    background-color: var(--dark-bg) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Primary Color Overwrite */
+.text-primary {
+    color: var(--primary-brown) !important;
+}
+
+/* Social Icon Buttons */
+.btn-social-top {
+    width: 32px;
+    height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #999999; /* Initial gray icon */
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin-left: 5px;
+    font-size: 13px;
+    transition: 0.3s all ease-in-out;
+    text-decoration: none;
+}
+
+.btn-social-top:hover {
+    background: var(--primary-brown);
+    color: #ffffff !important;
+    border-color: var(--primary-brown);
+    transform: translateY(-2px);
+}
+
+/* Responsive Handling */
+@media (max-width: 991.98px) {
+    .top-bar-container {
+        display: none; /* मोबाईलवर स्क्रीनशॉट प्रमाणे लपवण्यासाठी */
+    }
+}
